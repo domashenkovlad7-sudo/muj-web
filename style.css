@@ -1,0 +1,225 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f0;
+    color: #26332b;
+    line-height: 1.6;
+}
+
+/* Hlavička webu */
+header {
+    background-color: #173d2b;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+/* Navigace */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a8d88b;
+}
+
+/* Hlavní obsah */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+/* Nadpisy */
+h2 {
+    color: #21613d;
+    border-bottom: 2px solid #d5e5d4;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #34744b;
+}
+
+/* Obrázky */
+img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Tabulka */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #cbd8cc;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #21613d;
+    color: white;
+}
+
+/* Odkazy */
+a {
+    color: #21613d;
+}
+
+/* Patička */
+footer {
+    background-color: #173d2b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+.produkty {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 15px 5px 25px;
+    scroll-behavior: smooth;
+}
+
+/* Produktová karta */
+.produkt {
+    flex: 0 0 280px;
+    padding: 15px;
+    background-color: #f2f5f0;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.produkt img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Posuvník */
+.produkty::-webkit-scrollbar {
+    height: 10px;
+}
+
+.produkty::-webkit-scrollbar-thumb {
+    background-color: #21613d;
+    border-radius: 10px;
+}
+
+.produkty::-webkit-scrollbar-track {
+    background-color: #dce8dd;
+    border-radius: 10px;
+}
+.cena {
+    color: #21613d;
+    font-size: 20px;
+    font-weight: bold;
+}
+/* Hlavní banner */
+.banner {
+    min-height: 400px;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("img/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    color: white;
+}
+
+.banner-text {
+    max-width: 550px;
+}
+
+.banner-text h2 {
+    color: white;
+    font-size: 38px;
+    border: none;
+}
+
+.banner-text p {
+    font-size: 18px;
+}
+
+.banner-button {
+    display: inline-block;
+    background-color: #34744b;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.banner-button:hover {
+    background-color: #245c38;
+}
+@media (max-width: 600px) {
+
+    main {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .banner {
+        min-height: 350px;
+        padding: 20px;
+    }
+
+    .banner-text h2 {
+        font-size: 27px;
+    }
+
+    .banner-text p {
+        font-size: 15px;
+    }
+
+    .produkt {
+        flex-basis: 240px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+}
